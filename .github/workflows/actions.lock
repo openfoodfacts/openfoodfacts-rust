@@ -3,6 +3,8 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
+    '.github/workflows/actions-lock.yml':
+        - 'actions/checkout@v7.0.1'
     '.github/workflows/auto-assign-pr.yml':
         - 'toshimaru/auto-author-assign@v3.1.1'
     '.github/workflows/github-projects.yml':
@@ -11,7 +13,7 @@ workflows:
         - 'actions/labeler@v7.0.0'
     '.github/workflows/linter.yml':
         - 'actions/checkout@v7.0.1'
-        - 'github/super-linter@v7'
+        - 'super-linter/super-linter@v9.0.0'
     '.github/workflows/merge-conflict-autolabel.yml':
         - 'mschilde/auto-label-merge-conflicts@master'
     '.github/workflows/release-please.yml':
@@ -57,11 +59,6 @@ dependencies:
         commit: 'sha1-915412ff23e8b7659517e607487dbeae018f2934'
         owner_id: 9919
         repo_id: 259445878
-    'github/super-linter@v7':
-        ref: 'v7'
-        commit: 'sha1-b807e99ddd37e444d189cfd2c2ca1274d8ae8ef1'
-        owner_id: 9919
-        repo_id: 633129333
     'googleapis/release-please-action@v5.0.0':
         ref: 'v5.0.0'
         commit: 'sha1-45996ed1f6d02564a971a2fa1b5860e934307cf7'
@@ -77,6 +74,11 @@ dependencies:
         commit: 'sha1-7e8dda5d5ae3087670f9094b9724a9a091fc3ba1'
         owner_id: 17570430
         repo_id: 514211267
+    'super-linter/super-linter@v9.0.0':
+        ref: 'v9.0.0'
+        commit: 'sha1-2da136927bd4a73596db63044b504547c62cb854'
+        owner_id: 74564708
+        repo_id: 216581567
     'toshimaru/auto-author-assign@v3.1.1':
         ref: 'v3.1.1'
         commit: 'sha1-415448809ea5ba0e171b251632720b009df3d8d6'
